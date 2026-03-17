@@ -1,0 +1,23 @@
+{
+  "target_site": 4057,
+  "feature_cols": [
+    "Volume",
+    "sin_time",
+    "cos_time",
+    "sin_dow",
+    "cos_dow",
+    "IsWeekend"
+  ],
+  "target_col": "Volume",
+  "lookback": 12,
+  "train_shape": [
+    2368,
+    12,
+    6
+  ],
+  "test_shape": [
+    584,
+    12,
+    6
+  ]
+}
