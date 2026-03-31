@@ -1,0 +1,29 @@
+services:
+  trainer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: asm2b-traffic-trainer:latest
+    container_name: asm2b-traffic-trainer
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+      - pip-cache:/root/.cache/pip
+    ports:
+      - "8888:8888"
+    shm_size: "2gb"
+    environment:
+      TF_CPP_MIN_LOG_LEVEL: "2"
+    command:
+      - jupyter
+      - lab
+      - --ip=0.0.0.0
+      - --port=8888
+      - --no-browser
+      - --allow-root
+      - --ServerApp.token=
+      - --ServerApp.password=
+      - --ServerApp.root_dir=/workspace
+
+volumes:
+  pip-cache:

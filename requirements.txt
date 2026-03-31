@@ -1,0 +1,17 @@
+# Core data stack
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+joblib==1.4.2
+
+# Visualisation
+matplotlib==3.10.1
+seaborn==0.13.2
+
+# Notebook runtime
+jupyterlab==4.3.5
+notebook==7.3.2
+ipykernel==6.29.5
+
+# Deep learning (CPU)
+tensorflow-cpu==2.16.1

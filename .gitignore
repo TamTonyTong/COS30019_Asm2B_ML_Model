@@ -1,2 +1,14 @@
 *pdf
-processed_data/
+# processed_data/
+vertex_train.py
+submit_vertex_jobs.py
+VERTEX_AI_GUIDE.md
+all_sites_train_test_sequences.npz
+all_sites_index.json
+
+# Ignore all generated files under artifacts/
+artifacts_gru/*
+artifacts_cnn_lstm/*
+artifacts_lstm/*
+artifiacts_lstm_gru/*
+reports/*
