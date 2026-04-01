@@ -10,5 +10,5 @@ all_sites_index.json
 artifacts_gru/*
 artifacts_cnn_lstm/*
 artifacts_lstm/*
-artifiacts_lstm_gru/*
+artifacts_lstm_gru/*
 reports/*
